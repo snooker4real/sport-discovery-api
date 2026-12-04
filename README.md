@@ -25,7 +25,7 @@ Chaque recommandation renvoie un score et les raisons qui l'expliquent.
 
 ```bash
 ./gradlew bootRun   # API sur :8080
-./gradlew test
+./gradlew test       # tests sur une vraie PostgreSQL via Testcontainers (Docker requis)
 docker build -t sport-discovery-api .
 ```
 
