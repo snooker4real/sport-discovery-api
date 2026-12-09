@@ -1,0 +1,11 @@
+version: 2
+updates:
+  # Images de base épinglées par digest : Dependabot propose les mises à jour.
+  - package-ecosystem: "docker"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "gradle"
+    directory: "/"
+    schedule:
+      interval: "weekly"

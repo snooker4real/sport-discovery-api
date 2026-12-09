@@ -1,7 +1,9 @@
 build/
 .gradle/
 .git/
+.github/
 .idea/
-
 .env
 .env.*
+!.env.example
+*.md
