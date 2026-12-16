@@ -1,6 +1,6 @@
 # Sport Discovery API — build Gradle multi-étapes avec couche de dépendances
 # cachée, runtime JRE Alpine non-root, bases épinglées par digest.
-FROM gradle:9-jdk17@sha256:aa1e3bfefad26736c02d5d359647a931558a7442077be97caa4b523b16d80adc AS build
+FROM gradle:9-jdk17@sha256:b1519855caf683f916cbcc89eabf01fd83ee711ab8a7dcbfd0104ffb605f9436 AS build
 WORKDIR /app
 
 # Fichiers de build d'abord : téléchargement des dépendances mis en cache
