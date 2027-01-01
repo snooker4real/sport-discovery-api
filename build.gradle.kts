@@ -2,12 +2,12 @@ plugins {
     kotlin("jvm") version "2.2.21"
     kotlin("plugin.spring") version "2.2.21"
     kotlin("plugin.jpa") version "2.2.21"
-    id("org.springframework.boot") version "3.5.7"
+    id("org.springframework.boot") version "3.5.16"
     id("io.spring.dependency-management") version "1.1.7"
 }
 
 group = "fr.cindano"
-version = "0.2.0"
+version = "0.2.1"
 
 kotlin { jvmToolchain(17) }
 
